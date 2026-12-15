@@ -34,7 +34,9 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) | Prompte |
 |---|---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Anjamahefa | Mikajy | terminé | index |  |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Anjamahefa | Mikajy | terminé | index | Créer home.php avec le contenu de la page d'accueil (bannière, sections).
+Écrire la fonction page() et vérifier que http://localhost:8000/ s'affiche avec le style
+complet. |
 | 1 | Table `categorie`, menu issu de la base | Mikajy | Anjamahefa | en cours | | |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | | |
 | 3 | Fiche produit | | | | | |
