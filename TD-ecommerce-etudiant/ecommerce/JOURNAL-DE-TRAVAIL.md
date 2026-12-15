@@ -10,9 +10,9 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
+| Promotion / groupe | prom 19 / groupe B |
+| Date du TD | 15/12/2026 |
+| Dépôt Git (URL) | https://github.com/anjamahefa67/ETU004674-ETU004821 |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
 | Lien vers le dépôt public ou accès donné à l'enseignant | |
