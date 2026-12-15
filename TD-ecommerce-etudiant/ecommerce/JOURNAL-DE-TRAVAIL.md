@@ -34,8 +34,13 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) | Prompte |
 |---|---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Anjamahefa | Mikajy | terminé | index |  |
-| 1 | Table `categorie`, menu issu de la base | Mikajy | Anjamahefa | en cours | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Anjamahefa | Mikajy | terminé | `index` | 
+• Copier le dossier assets/ du template dans public/assets/.
+• Créer layout.php, partials/header.php et partials/footer.php à partir de index.html.
+• Créer home.php avec le contenu de la page d'accueil (bannière, sections).
+• Écrire la fonction page() et vérifier que http://localhost:8000/ s'affiche avec le style
+complet |
+| 1 | Table `categorie`, menu issu de la base | Mikajy | Anjamahefa | `en cours` | | |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | | |
 | 3 | Fiche produit | | | | | |
 | 4 | Backoffice : ajout et liste | | | | | |
